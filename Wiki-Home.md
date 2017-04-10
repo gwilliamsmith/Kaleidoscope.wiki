@@ -14,4 +14,3 @@ This wiki, much like the code for Kaleidoscope itself, is continuously in progre
 * Mouse Controls
 * Menus
 * Debug Options
-* 

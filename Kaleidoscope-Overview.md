@@ -8,6 +8,8 @@ There are a few sets of available rules within Kaleidoscope governing line behav
 * If there is already a line where one would be created, that line is left alone, and is not overwritten.
 * If the line is a straight line, create two diagonal lines at each end, each pair forming a right angle.
 * If the line is a diagonal line, create two straight lines at each end, each pair forming a right angle.
+* Lines lose one health(lifespan) per step, including the step in which they were created.
+* If a line has no health(lifespan) remaining, it dies and disappears.
 
 During runtime, Kaleidoscope evaluates each line (represented by a `GraphTuple` in code) according to those rules. In addition to the default rules, there are currently three other sets of rules that Kaleidoscope can follow:
 

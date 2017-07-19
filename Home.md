@@ -9,7 +9,7 @@ This wiki, much like the code for Kaleidoscope itself, is continuously in progre
 ### Table of Contents
 
 * [Kaleidoscope Overview](https://github.com/gwilliamsmith/Kaleidoscope/wiki/Kaleidoscope-Overview)
-* Graph Structure
+* [Graph Structure](https://github.com/gwilliamsmith/Kaleidoscope/wiki/Graph-Structure)
 * Setting Up a Grid
 * Mouse Controls
 * Menus

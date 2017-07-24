@@ -12,8 +12,9 @@ The `Graph` class in Kaleidoscope is essentially a matrix of `GraphNode`s, all o
  
 * Only reproduce if a line does not touch any lines in the direction it is to reproduce.
 * If there is already a line where one would be created, that line is left alone, and is not overwritten.
-* If the line is a straight line, create two diagonal lines at each end, each pair forming a right angle.
-* If the line is a diagonal line, create two straight lines at each end, each pair forming a right angle.
+* A line that is able to reproduce, that line will create up to two lines at each end, each pair forming a right angle
+  * If the line is a straight line, create two diagonal lines at each end, each pair forming a right angle.
+  * If the line is a diagonal line, create two straight lines at each end, each pair forming a right angle.
 * Lines lose one health(lifespan) per step, including the step in which they were created.
 * If a line has no health(lifespan) remaining, it dies and disappears.
 
@@ -33,4 +34,4 @@ In building the queue, the `Graph` checks to ensure that the number of connectio
 
 ### `GraphTuple` Reproduction
 
-After the queue has been built by `Graph.buildQueue()`, the `Graph` is ready to prompt the connections to reproduce.
+After the queue has been built by `Graph.buildQueue()`, the `Graph` is ready to prompt the connections to reproduce. Iterating through the queue, the `Graph` examines each enqueued node, and creates the appropriate children `GraphTuple`s for each parent `GraphTuple`. After the queue has been emptied, each non-edge `GraphTuple` present has its lifespan decreased by its decayRate (1 by default), then is evaluated again to check and see if it is still alive. If that connection has decayed beyond 0 health/lifespan, that `GraphTuple` object "dies", and is removed, opening up space for other connections to be made.

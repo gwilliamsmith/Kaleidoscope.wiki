@@ -10,7 +10,7 @@ This wiki, much like the code for Kaleidoscope itself, is continuously in progre
 
 * [Kaleidoscope Overview](https://github.com/gwilliamsmith/Kaleidoscope/wiki/Kaleidoscope-Overview)
 * [Graph Structure](https://github.com/gwilliamsmith/Kaleidoscope/wiki/Graph-Structure)
-* Setting Up a Grid
+* [Setting Up a Grid](https://github.com/gwilliamsmith/Kaleidoscope/wiki/Setting-Up-a-Grid)
 * Mouse Controls
 * Menus
 * Debug Options

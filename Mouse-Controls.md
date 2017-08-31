@@ -13,3 +13,10 @@ Using the mouse is how users will place new lines on the grid. Left-clicking on 
 ### The Right-Click Menu
 
 Much like most other applications, Kaleidoscope contains a right-click menu that contains a number of useful operations.
+
+At the moment, the current operations are:
+
+*  Step the grid forward
+*  Run grid steps on a loop
+*  Display the average color of all the lines on the grid, excluding edges
+*  Connect to a database (used to gather statistics on line information) 
